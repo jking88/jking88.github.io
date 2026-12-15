@@ -48,7 +48,7 @@ export const experience = [
     dates: "Jul 2019 — Jun 2022",
     bullets: [
       "Delivered 50+ features in Angular, supporting the company's rapid growth in the data privacy market.",
-      "Built a D3.js data lineage visualization showing how data moves between tables.",
+      "Built a D3.js data lineage visualization showing data connections between tables defined within Cosmos DB.",
       "Raised unit test coverage from 0% to the team's 70% requirement.",
       "Demoed new features weekly to 30+ coworkers and used their feedback to refine them before release.",
     ],
