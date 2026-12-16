@@ -35,7 +35,7 @@ export const experience = [
         label: "Software Engineer II, contractor via Hoylu",
         dates: "Aug 2022 — Apr 2025",
         bullets: [
-          "Built a product returns process (Kotlin, Spring Boot, React, AWS S3, Lambda, and SQS) designed to support an expected volume of thousands of returns per year.",
+          "Built a product returns process (Kotlin, Spring Boot, React, AWS S3, Lambda, and SQS) designed to support an expected volume of around 10,000 returns per year.",
           "Improved auto-import so uploaded images trigger AI-driven data extraction that fills in user orders automatically.",
           "Expanded the Node.js price scraper to cover more retailers for more competitive pricing.",
           "Analyzed large-scale order data to quantify the Marlo platform's value for eye care providers, and used Datadog to track down and resolve production bugs.",
