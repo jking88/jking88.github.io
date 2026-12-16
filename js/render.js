@@ -1,5 +1,5 @@
 import { iconSvg } from "./icons.js";
-import { profile, experience, projects, skills, links } from "../data/content.js";
+import { profile, experience, projects, links } from "../data/content.js";
 
 /** Create an element with optional class and text. */
 function el(tag, className, text) {
@@ -99,15 +99,6 @@ function renderProjects() {
   });
 }
 
-function renderSkills() {
-  const grid = document.getElementById("skills-grid");
-  Object.entries(skills).forEach(([group, items]) => {
-    const card = el("article", "card reveal");
-    card.append(el("h3", "card__title", group), tagList(items));
-    grid.append(card);
-  });
-}
-
 /** Set up an anchor for `href`; external links open in a new tab. */
 function linkTo(anchor, href) {
   anchor.href = href;
@@ -135,6 +126,5 @@ export function renderContent() {
   renderProfile();
   renderExperience();
   renderProjects();
-  renderSkills();
   renderLinks();
 }

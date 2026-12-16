@@ -39,7 +39,7 @@ export const experience = [
         ],
       },
     ],
-    tech: ["Kotlin", "Spring Boot", "React", "Node.js", "Python", "MongoDB", "AWS", "Datadog"],
+    tech: ["Python", "TypeScript", "React", "MongoDB", "Node.js", "AWS", "Kotlin", "Spring Boot", "Datadog", "Git", "GitLab", "Docker", "Jira", "Confluence"],
   },
   {
     role: "Software Engineer",
@@ -67,13 +67,6 @@ export const projects = [
     href: "", // TODO: link to repo or App Store page (leave empty to hide)
   },
 ];
-
-export const skills = {
-  Languages: ["TypeScript", "JavaScript", "Python", "Kotlin", "Java", "HTML", "CSS"],
-  "Frameworks & Libraries": ["React", "Redux", "Angular", "RxJS", "Spring Boot", "Node.js", "SwiftUI", "D3.js"],
-  "Data & Cloud": ["MongoDB", "Firebase", "AWS (S3, Lambda, SQS, ECS, API Gateway, Athena)"],
-  Tools: ["Git", "GitLab", "Bitbucket", "Jira", "Jenkins", "Datadog", "Docker", "Confluence"],
-};
 
 // Shown as icon buttons in the hero.
 // Entries with an empty `href` are hidden.
