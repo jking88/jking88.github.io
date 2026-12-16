@@ -24,15 +24,18 @@ export const experience = [
         label: "Senior Software Engineer & Team Lead",
         dates: "May 2025 — Present",
         bullets: [
-          "Lead a team that grew from 3 to 8 developers building integrations between the Marlo platform and multiple eye care EHR systems.",
-          "Scaled the EHR integrations to 100+ pilot offices, bringing in over 100,000 new patients and driving millions of dollars in new sales.",
+          "Lead a team that grew from 3 to 8 developers building integrations between the Marlo eye care commerce platform and multiple electronic health record (EHR) systems.",
+          "Scaled the EHR integrations to over 130 pilot practices, bringing in over 150,000 new patients and driving millions of dollars in new sales.",
+          "Launched 4 ordering pilots that now intake and process hundreds of orders directly from practices' EHRs (RevolutionEHR and Eyefinity Encompass).",
+          "Built the screens eye care practices use to set up their EHR integration in Marlo, from configuring mappings to tracking patients that failed to sync.",
+          "Improved the EHR sync pipeline that normalizes and maps patient, order, and prescription data into Marlo, reducing production incidents and sync times.",
         ],
       },
       {
         label: "Software Engineer II, contractor via Hoylu",
         dates: "Aug 2022 — Apr 2025",
         bullets: [
-          "Built a product returns process (Kotlin, Spring Boot, React, AWS) designed to support an expected volume of thousands of returns per year.",
+          "Built a product returns process (Kotlin, Spring Boot, React, AWS S3, Lambda, and SQS) designed to support an expected volume of thousands of returns per year.",
           "Improved auto-import so uploaded images trigger AI-driven data extraction that fills in user orders automatically.",
           "Expanded the Node.js price scraper to cover more retailers for more competitive pricing.",
           "Analyzed large-scale order data to quantify the Marlo platform's value for eye care providers, and used Datadog to track down and resolve production bugs.",
