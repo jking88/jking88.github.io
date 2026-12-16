@@ -25,7 +25,7 @@ export const experience = [
         dates: "May 2025 — Present",
         bullets: [
           "Lead a team that grew from 3 to 8 developers building integrations between the Marlo eye care commerce platform and multiple electronic health record (EHR) systems.",
-          "Scaled the EHR integrations to over 130 pilot practices, bringing in over 150,000 new patients and driving millions of dollars in new sales.",
+          "Scaled the EHR integrations to over 100 pilot practices, bringing in over 150,000 new patients and driving millions of dollars in new sales.",
           "Launched 4 ordering pilots that now intake and process hundreds of orders directly from practices' EHRs (RevolutionEHR and Eyefinity Encompass).",
           "Built the screens eye care practices use to set up their EHR integration in Marlo, from configuring mappings to tracking patients that failed to sync.",
           "Improved the EHR sync pipeline that normalizes and maps patient, order, and prescription data into Marlo, reducing production incidents and sync times.",
