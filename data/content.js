@@ -24,9 +24,9 @@ export const experience = [
         label: "Senior Software Engineer & Team Lead",
         dates: "May 2025 — Present",
         bullets: [
-          "Lead a team that grew from 3 to 8 developers building integrations between the Marlo eye care commerce platform and multiple electronic health record (EHR) systems.",
-          "Scaled the EHR integrations to over 100 pilot practices, bringing in over 150,000 new patients and driving millions of dollars in new sales.",
-          "Launched 4 ordering pilots that now intake and process hundreds of orders directly from practices' EHRs (RevolutionEHR and Eyefinity Encompass).",
+          "Led a team that grew from 3 to 8 developers integrating the Marlo eye care platform with electronic health record (EHR) systems, including RevolutionEHR and Eyefinity Encompass.",
+          "Scaled the EHR integrations to over 100 pilot practices, bringing in over 150,000 new patients and driving $4M+ in new sales.",
+          "Launched product ordering at 4 of the pilot practices, processing EHR-created orders through each practice's distributor and sending tracking back to the EHR.",
           "Built the screens eye care practices use to set up their EHR integration in Marlo, from configuring mappings to tracking patients that failed to sync.",
           "Improved the EHR sync pipeline that normalizes and maps patient, order, and prescription data into Marlo, reducing production incidents and sync times.",
         ],
