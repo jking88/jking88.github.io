@@ -2,10 +2,10 @@
 // TODO: replace every placeholder below with your real information.
 
 export const profile = {
-  name: "Jon King",
+  name: "Jonathan King",
   role: "Software Engineer",
   pitch: "Full-stack engineer with 6+ years of experience building web and mobile products, from data privacy software to eye care commerce.",
-  footer: `© ${new Date().getFullYear()} Jon King`,
+  footer: `© ${new Date().getFullYear()} Jonathan King`,
 };
 
 // `logo` (optional, on experience and project entries) is a path to an image,
