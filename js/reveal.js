@@ -16,7 +16,7 @@ function initReveal() {
 
 /** Highlight the nav link for the section currently in view. */
 function initActiveNav() {
-  const links = document.querySelectorAll(".nav__link");
+  const links = document.querySelectorAll('.nav__link[href^="#"]');
   const sections = [...links].map((link) => document.querySelector(link.getAttribute("href")));
 
   const observer = new IntersectionObserver(
