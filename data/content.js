@@ -27,8 +27,8 @@ export const experience = [
           "Led a team that grew from 3 to 8 developers integrating the Marlo eye care platform with electronic health record (EHR) systems, including RevolutionEHR and Eyefinity Encompass.",
           "Mentored engineers on technical decisions, reviewed their pull requests, and kept feature delivery on schedule.",
           "Scaled EHR integrations to 100+ pilot practices, adding 150,000+ new patients and $4M+ in new sales.",
-          "Drove architecture for the Python/AWS service syncing EHR patient, order, and prescription data into Marlo, tracing errors to root causes and hardening retry logic to prevent missed data.",
-          "Launched a pilot routing 400+ EHR product orders through Marlo to distributors, then cut the order failure rate by about two-thirds by fixing product matching and patient/prescription syncing.",
+          "Evolved and expanded the architecture of Python-based EHR integration services using AWS Lambda, SQS, EventBridge, API Gateway, and ECS/Fargate to sync patient, order, and prescription data across platforms.",
+          "Launched a pilot routing 400+ EHR product orders through Marlo to distributors, then cut the order failure rate by ~66% through improved product matching and patient/prescription syncing.",
         ],
       },
       {
