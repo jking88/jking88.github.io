@@ -28,7 +28,7 @@ export const experience = [
           "Scaled electronic health record (EHR) integrations for the Marlo eye care platform, including RevolutionEHR and Eyefinity Encompass, to 100+ pilot practices, adding 150,000+ new patients and $4M+ in new sales.",
           "Strengthened Python-based EHR sync services on AWS (Lambda, SQS, EventBridge, API Gateway, ECS/Fargate) by improving retry logic and resolving root causes of failed patient syncs.",
           "Launched a pilot routing 400+ EHR product orders through Marlo to distributors, then cut the order failure rate by ~66% through improved product matching and patient/prescription syncing.",
-          "Built automated order failure classification backed by a custom MongoDB collection for stakeholder reporting, paired with structured Datadog logging across Lambda and ECS to accelerate debugging.",
+          "Implemented automated order failure classification backed by a custom MongoDB collection for stakeholder reporting, paired with structured Datadog logging across Lambda and ECS to accelerate debugging.",
         ],
       },
       {
@@ -52,9 +52,9 @@ export const experience = [
     bullets: [
       "Delivered 50+ Angular features, including data subject access request (DSAR) and data redaction tools.",
       "Wrote Jasmine unit tests that helped raise coverage across the application from 0% to 70%.",
-      "Built a D3.js data lineage visualization that lets users trace how data connects across tables.",
+      "Created a D3.js data lineage visualization that lets users trace how data connects across tables.",
     ],
-    tech: ["Angular", "TypeScript", "RxJS", "D3.js"],
+    tech: ["Angular", "TypeScript", "RxJS", "D3.js", "Jasmine"],
   },
 ];
 
